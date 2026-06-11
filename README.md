@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 ![Tests](https://img.shields.io/badge/Tests-pytest-blue)
 
-> **A production-grade autonomous AI agent** that takes a job description, researches the company, scores candidate fit, generates a tailored resume summary and cover letter — all through a self-directed multi-step pipeline with confidence-gating and human-in-the-loop escalation.
+> **A production-grade autonomous AI agent** that takes a job description, researches the company, scores candidate fit, generates a tailored resume summary and cover letter all through a self-directed multi-step pipeline with confidence-gating and human-in-the-loop escalation.
 
 Built with **LangGraph** + **Claude API** to showcase real agentic AI engineering: typed state machines, conditional routing, tool use, memory, observability, and responsible AI patterns.
 
@@ -326,7 +326,7 @@ This project is designed to be extended:
 
 **Kartheek Kamadana**
 Senior ML Engineer | Agentic AI | Data Engineering
-[LinkedIn](https://linkedin.com/in/kartheek-kamadana) · [GitHub](https://github.com/kartheek-kamadana)
+[LinkedIn]([(https://www.linkedin.com/in/kartheek-kamadana-2a29a249/)]) · [GitHub]([(https://github.com/KKkarthikK)])
 
 ---
 
