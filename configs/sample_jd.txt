@@ -1,0 +1,18 @@
+Data Engineer, Machine Learning, Manufacturing Quality
+Tesla — Fremont, California
+
+What You'll Do:
+Design and develop anomaly detection platforms for creating, tracking, and applying statistical and machine learning models in production environments, with a focus on identifying deviations in real-time manufacturing processes using high-resolution and time series data from global sites.
+
+Create and refine machine learning models to maximize accuracy and impact, incorporating techniques like sequence modeling (e.g., LSTMs, transformers) and feature engineering; engage stakeholders and rapidly iterate based on feedback to improve predictions for equipment failures and quality issues.
+
+Design and develop ETLs, data pipelines, automation systems, and APIs for retrieving, processing, analyzing, and visualizing batch and real-time data, ensuring scalability and low-latency handling of large-scale datasets from worldwide equipment sources.
+
+Analyze manufacturing, equipment, and vehicle data to extract useful statistics and insights about failures, enabling early prediction of issues and proactive actions through ML-driven forecasting and pattern recognition across global sites.
+
+What You'll Bring:
+- 3+ years in data engineering, machine learning, or related fields
+- Extensive Python experience
+- Experience with Spark, Kafka, Hadoop, HBase, MongoDB, MySQL, MicrosoftSQL, Oracle
+- Docker, Kubernetes, Airflow, Jenkins
+- Scikit-Learn, TensorFlow, PyTorch, Keras

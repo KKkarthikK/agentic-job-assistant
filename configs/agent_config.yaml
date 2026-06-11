@@ -1,0 +1,14 @@
+agent:
+  model: claude-opus-4-5        # Anthropic model to use
+  max_iterations: 10            # Max LangGraph steps
+  confidence_threshold: 0.65    # Below this → human escalation
+  fit_threshold: 0.40           # Below this → human escalation
+  temperature: 0.0              # Deterministic outputs
+
+search:
+  max_results: 5                # DuckDuckGo results per query
+  timeout_seconds: 10
+
+output:
+  save_audit: true
+  output_dir: outputs/
